@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Бритва — барбершоп (демо)</title>
+  <meta name="description" content="Демонстраційний лендінг барбершопу з калькулятором послуг.">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#top">Бритва</a>
+    <nav class="nav">
+      <a href="#price" data-i18n="navPrice">Послуги</a>
+      <a href="#works" data-i18n="navWorks">Роботи</a>
+      <a href="#contacts" data-i18n="navContacts">Контакти</a>
+    </nav>
+    <div class="lang" id="lang">
+      <button type="button" data-lang="uk">UA</button>
+      <button type="button" data-lang="en">EN</button>
+      <button type="button" data-lang="ru">RU</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero__text">
+        <p class="kicker" data-i18n="kicker">Чоловічий барбершоп</p>
+        <h1>Бритва</h1>
+        <p class="lead" data-i18n="lead">Без зайвих розмов. Рівний перехід, гостре лезо, гарячий рушник.</p>
+        <a class="btn" href="#price" data-i18n="cta">Порахувати візит</a>
+        <p class="status" id="open-status"></p>
+      </div>
+    </section>
+
+    <section class="section" id="price">
+      <h2 data-i18n="priceTitle">Збери свій візит</h2>
+      <p class="sub" data-i18n="priceSub">Познач послуги — одразу побачиш ціну і час.</p>
+      <div class="calc">
+        <ul class="services" id="services"></ul>
+        <aside class="summary" aria-live="polite">
+          <h3 data-i18n="yourVisit">Твій візит</h3>
+          <ul id="chosen"></ul>
+          <p class="discount" id="discount" hidden></p>
+          <dl>
+            <dt data-i18n="time">Час</dt><dd id="time">0</dd>
+            <dt data-i18n="total">До сплати</dt><dd class="total" id="total">0 ₴</dd>
+          </dl>
+          <a class="btn" href="tel:+380000000000" data-i18n="call">Записатися дзвінком</a>
+          <button class="btn btn--ghost" type="button" id="copy" data-i18n="copy" disabled>Скопіювати вибір</button>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="works">
+      <h2 data-i18n="worksTitle">Роботи</h2>
+      <div class="gallery" id="gallery"></div>
+    </section>
+
+    <section class="section contacts" id="contacts">
+      <div class="contacts__info">
+        <h2 data-i18n="contactsTitle">Приходь</h2>
+        <dl>
+          <dt data-i18n="addressLabel">Адреса</dt><dd data-i18n="address">вул. Демонстраційна, 1</dd>
+          <dt data-i18n="hoursLabel">Графік</dt><dd data-i18n="hours">щодня 10:00–20:00</dd>
+          <dt data-i18n="phoneLabel">Телефон</dt><dd><a href="tel:+380000000000">+380 00 000 00 00</a></dd>
+        </dl>
+      </div>
+      <img src="https://images.unsplash.com/photo-1621645582931-d1d3e6564943?w=900&q=70&auto=format" alt="" loading="lazy">
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p data-i18n="footer">Демонстраційний сайт. Барбершоп, адреса, телефон і ціни вигадані.</p>
+    <p>Фото: <a href="https://unsplash.com" rel="noopener">Unsplash</a></p>
+  </footer>
+
+  <dialog class="viewer" id="viewer"><img id="viewer-img" alt=""></dialog>
+  <script src="script.js"></script>
+</body>
+</html>
